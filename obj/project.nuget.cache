@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "7WQro93xfRM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\bodya\\OneDrive\\Рабочий стол\\homework\\ShoppingCartApi\\ShoppingCartApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bodya\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\bodya\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
